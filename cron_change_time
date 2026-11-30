@@ -1,9 +1,9 @@
 trigger by: schedule
-schedule expression: 17 4 * * *
+schedule expression: 17 8 * * *
 current system time:
-UTC: 26-11-30 15:43:35
-北京时间: 26-11-30 23:43:35
+UTC: 26-11-30 21:38:04
+北京时间: 26-12-01 05:38:04
 stable cron: regular UTC 17th minute; late candidates UTC 13:37/14:37/15:37
 late strategy: primary waits for Beijing 22:00-22:20; delayed runs use current time
-random target minute: 35
-random wait seconds: 338
+random target minute: 31
+random wait seconds: 351
